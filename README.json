@@ -19,7 +19,7 @@
             "open_issues": 36,
             "owner": "mailchimp",
             "repo": "email-blueprints",
-            "stars": 7025,
+            "stars": 7024,
             "topics": []
           },
           "first_seen": "2026-08-28T19:31:17.232Z"
@@ -40,7 +40,7 @@
             "open_issues": 12,
             "owner": "mailgun",
             "repo": "transactional-email-templates",
-            "stars": 6916,
+            "stars": 6915,
             "topics": []
           },
           "first_seen": "2026-08-28T19:31:17.232Z"
@@ -112,7 +112,7 @@
             "open_issues": 3,
             "owner": "InterNations",
             "repo": "antwort",
-            "stars": 3555,
+            "stars": 3554,
             "topics": []
           },
           "first_seen": "2026-08-28T19:31:17.232Z"
@@ -255,7 +255,7 @@
             "language": "Go",
             "license": "MIT",
             "last_commit": "2026-11-27T16:03:48Z",
-            "open_issues": 15,
+            "open_issues": 16,
             "owner": "AfterShip",
             "repo": "email-verifier",
             "stars": 1668,
@@ -293,7 +293,7 @@
             "open_issues": 95,
             "owner": "postalserver",
             "repo": "postal",
-            "stars": 16985,
+            "stars": 16987,
             "topics": [
               "mail",
               "mail-server",
@@ -326,7 +326,7 @@
             "open_issues": 272,
             "owner": "simple-login",
             "repo": "app",
-            "stars": 7167,
+            "stars": 7166,
             "topics": [
               "aliases",
               "email",
@@ -428,7 +428,7 @@
             "open_issues": 255,
             "owner": "mailhog",
             "repo": "MailHog",
-            "stars": 16213,
+            "stars": 16214,
             "topics": []
           },
           "first_seen": "2026-08-28T19:31:17.232Z"
@@ -514,7 +514,7 @@
                 "id": 607325717,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T12:28:18Z",
+                "last_commit": "2026-11-28T02:36:38Z",
                 "open_issues": 16,
                 "owner": "jonathandion",
                 "repo": "mono",
@@ -539,7 +539,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T17:35:10.223Z",
+    "last_updated": "2026-11-28T16:18:38.546Z",
     "original_repository_info": {
       "archived": false,
       "description": "✉️ An awesome list of resources to build better emails.",
