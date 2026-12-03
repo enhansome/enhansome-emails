@@ -19,7 +19,7 @@
             "open_issues": 36,
             "owner": "mailchimp",
             "repo": "email-blueprints",
-            "stars": 7026,
+            "stars": 7027,
             "topics": []
           },
           "first_seen": "2026-08-28T19:31:17.232Z"
@@ -61,7 +61,7 @@
             "open_issues": 13,
             "owner": "emailmonday",
             "repo": "Cerberus",
-            "stars": 5145,
+            "stars": 5146,
             "topics": [
               "cerberus",
               "email",
@@ -112,7 +112,7 @@
             "open_issues": 3,
             "owner": "InterNations",
             "repo": "antwort",
-            "stars": 3554,
+            "stars": 3553,
             "topics": []
           },
           "first_seen": "2026-08-28T19:31:17.232Z"
@@ -289,11 +289,11 @@
             "id": 88740103,
             "language": "Ruby",
             "license": "MIT",
-            "last_commit": "2026-12-02T00:51:46Z",
-            "open_issues": 98,
+            "last_commit": "2026-12-02T07:14:21Z",
+            "open_issues": 102,
             "owner": "postalserver",
             "repo": "postal",
-            "stars": 16993,
+            "stars": 16999,
             "topics": [
               "mail",
               "mail-server",
@@ -322,11 +322,11 @@
             "id": 228877522,
             "language": "Python",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-01T16:22:07Z",
-            "open_issues": 273,
+            "last_commit": "2026-12-02T15:41:14Z",
+            "open_issues": 272,
             "owner": "simple-login",
             "repo": "app",
-            "stars": 7174,
+            "stars": 7179,
             "topics": [
               "aliases",
               "email",
@@ -428,7 +428,7 @@
             "open_issues": 255,
             "owner": "mailhog",
             "repo": "MailHog",
-            "stars": 16213,
+            "stars": 16215,
             "topics": []
           },
           "first_seen": "2026-08-28T19:31:17.232Z"
@@ -514,7 +514,7 @@
                 "id": 607325717,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-30T21:13:52Z",
+                "last_commit": "2026-12-02T12:57:51Z",
                 "open_issues": 16,
                 "owner": "jonathandion",
                 "repo": "mono",
@@ -539,7 +539,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T04:50:00.185Z",
+    "last_updated": "2026-12-03T09:17:44.528Z",
     "original_repository_info": {
       "archived": false,
       "description": "✉️ An awesome list of resources to build better emails.",
@@ -551,7 +551,7 @@
       "open_issues": 63,
       "owner": "jonathandion",
       "repo": "awesome-emails",
-      "stars": 2779,
+      "stars": 2781,
       "topics": [
         "awesome",
         "email",
